@@ -1,6 +1,6 @@
 ---
 name: sigmaos-genoffice-slides-maintenance
-description: Maintain SigmaOS-genoffice-slides (system): SigmaOS GenOffice — Presentation slides component
+description: "Maintain SigmaOS-genoffice-slides (system): SigmaOS GenOffice — Presentation slides component"
 ---
 
 # SigmaOS-genoffice-slides Maintenance & Parity Skill
