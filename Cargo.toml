@@ -3,7 +3,7 @@ name = "sigmaos_genoffice_slides"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS GenOffice — Presentation slides component"
+description = "GenOffice presentation slides library"
 
 [[bin]]
 name = "genoffice-slides"
