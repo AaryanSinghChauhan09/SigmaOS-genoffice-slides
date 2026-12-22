@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-slides
 
-- **Description:** SigmaOS GenOffice — Presentation slides component
+- **Description:** GenOffice presentation slides library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~386 non-empty LOC
 - **Tests:** none detected
